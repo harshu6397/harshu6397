@@ -61,6 +61,7 @@ const harsh = {
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🧩 [**AI-Flow-Builder**](https://github.com/harshu6397/AI-Flow-Builder) | Build AI workflows as graphs (prompt → LLM → JSON) and run them with a step-by-step trace; safe node types, Redis cache, web UI, 28 tests | Python · FastAPI · OpenAI/Groq/Ollama · MongoDB · Redis |
 | 🔎 [**text-to-MQL**](https://github.com/harshu6397/text-to-MQL) | Turns plain-English questions into MongoDB queries with AI agents, collection detection and query validation | Python · FastAPI · OpenAI · Cohere · MongoDB |
 | 🔀 [**free-llms-proxy-apis**](https://github.com/harshu6397/free-llms-proxy-apis) | One unified API for many LLM providers (OpenAI, Anthropic, Groq, Cohere, Ollama…) | TypeScript · Node.js · Zod |
 | 📧 [**email-microservice**](https://github.com/harshu6397/email-microservice) | Templated email service with MongoDB-stored Jinja2 templates, history and a dashboard | Python · FastAPI · MongoDB |
