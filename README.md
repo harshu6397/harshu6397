@@ -1,7 +1,7 @@
 <img src="./assets/header.svg" width="100%" alt="Harsh Kumar — AI Engineer &amp; Backend Developer" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+intelligent+backend+systems;where+AI+meets+scalable+architecture;LLMs+%E2%80%A2+Voice+AI+%E2%80%A2+Distributed+backends" alt="Building intelligent backend systems where AI meets scalable architecture" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+intelligent+backend+systems;where+AI+meets+scalable+architecture;LLMs+%E2%80%A2+Voice+AI+%E2%80%A2+Computer+Vision;Distributed+backends+that+scale" alt="Building intelligent backend systems where AI meets scalable architecture" />
 </p>
 
 <p align="center">
@@ -21,12 +21,13 @@ const harsh = {
   company:    "iWish AI",
   experience: "4 years",
   location:   "Noida, India",
-  focus:      ["LLM-powered products", "real-time voice AI", "scalable backend systems"],
+  focus:      ["LLM-powered products", "real-time voice AI", "computer vision", "scalable backend systems"],
   motto:      "Building intelligent backend systems where AI meets scalable architecture",
 };
 ```
 
 - 🤖 I build **AI features that run in production**: LLM workflows, function calling, and real-time voice agents (OpenAI Realtime, Twilio Media Streams, Deepgram).
+- 👁️ I work on **computer vision with OpenCV**: real-time face recognition and face-based login/attendance systems, streamed over WebSockets.
 - ⚙️ I design **backends that scale**: NestJS & FastAPI services, queues and event-driven systems (Azure Service Bus, Redis, BullMQ, AWS SQS), WebSockets.
 - 🔐 I care about the boring parts that matter: **RBAC, consent/compliance, testing and observability**.
 - 🌱 Currently exploring **AI agents, MCP and evaluation of LLM systems**.
@@ -38,7 +39,7 @@ const harsh = {
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,python,fastapi,mongodb,postgres,mysql&perline=10" alt="Languages, frameworks and databases" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=redis,aws,azure,docker,githubactions,vercel,react,nextjs,linux,git&perline=10" alt="Infra and tools" />
+  <img src="https://skillicons.dev/icons?i=redis,aws,azure,docker,githubactions,vercel,react,nextjs,opencv,linux,git&perline=11" alt="Infra and tools" />
 </p>
 
 <p align="center">
@@ -49,6 +50,8 @@ const harsh = {
   <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
   <img src="https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white" alt="BullMQ" />
   <img src="https://img.shields.io/badge/Azure_Service_Bus-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Service Bus" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Computer_Vision-0EA5E9?style=flat-square" alt="Computer Vision" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
 </p>
 
