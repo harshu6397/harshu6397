@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=190&section=header&text=Harsh%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%26%20Backend%20Developer&descSize=20&descAlignY=58" width="100%" alt="Harsh Kumar — AI Engineer & Backend Developer" />
+<img src="./assets/header.svg" width="100%" alt="Harsh Kumar — AI Engineer &amp; Backend Developer" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+intelligent+backend+systems;where+AI+meets+scalable+architecture;LLMs+%E2%80%A2+Voice+AI+%E2%80%A2+Distributed+backends" alt="Building intelligent backend systems where AI meets scalable architecture" />
@@ -69,14 +69,8 @@ const harsh = {
 
 ---
 
-### 📊 GitHub stats
+### 📊 Contributions
 
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=harshu6397&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=harshu6397&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=harshu6397&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="" />
