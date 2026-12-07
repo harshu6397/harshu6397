@@ -61,6 +61,7 @@ const harsh = {
 
 | Project | What it does | Stack |
 |---|---|---|
+| 📝 [**afterword**](https://github.com/harshu6397/afterword) | Paste a YouTube link, get study notes, a blog post or an article written from what was actually said; OpenAI speech-to-text, versions, PDF/Word export, share links, dark mode | Python · FastAPI · OpenAI · React · PostgreSQL · Redis · Stripe |
 | 🧩 [**ai-workflow-engine**](https://github.com/harshu6397/ai-workflow-engine) | Build AI workflows as graphs (prompt → LLM → JSON) and run them with a step-by-step trace; safe node types, Redis cache, web UI, 28 tests | Python · FastAPI · OpenAI/Groq/Ollama · MongoDB · Redis |
 | 🔎 [**askmongo**](https://github.com/harshu6397/askmongo) | Turns plain-English questions into MongoDB queries with AI agents, collection detection and query validation | Python · FastAPI · OpenAI · Cohere · MongoDB |
 | 🔀 [**llm-gateway**](https://github.com/harshu6397/llm-gateway) | One unified API for many LLM providers (OpenAI, Anthropic, Groq, Cohere, Ollama…) | TypeScript · Node.js · Zod |
