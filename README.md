@@ -61,13 +61,13 @@ const harsh = {
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🧩 [**AI-Flow-Builder**](https://github.com/harshu6397/AI-Flow-Builder) | Build AI workflows as graphs (prompt → LLM → JSON) and run them with a step-by-step trace; safe node types, Redis cache, web UI, 28 tests | Python · FastAPI · OpenAI/Groq/Ollama · MongoDB · Redis |
-| 🔎 [**text-to-MQL**](https://github.com/harshu6397/text-to-MQL) | Turns plain-English questions into MongoDB queries with AI agents, collection detection and query validation | Python · FastAPI · OpenAI · Cohere · MongoDB |
-| 🔀 [**free-llms-proxy-apis**](https://github.com/harshu6397/free-llms-proxy-apis) | One unified API for many LLM providers (OpenAI, Anthropic, Groq, Cohere, Ollama…) | TypeScript · Node.js · Zod |
-| 📧 [**email-microservice**](https://github.com/harshu6397/email-microservice) | Templated email service with MongoDB-stored Jinja2 templates, history and a dashboard | Python · FastAPI · MongoDB |
-| ☁️ [**s3-microservice**](https://github.com/harshu6397/s3-microservice) | Async S3 file service with presigned URLs, bulk operations and JWT auth | Python · FastAPI · AWS S3 · Docker |
+| 🧩 [**ai-workflow-engine**](https://github.com/harshu6397/ai-workflow-engine) | Build AI workflows as graphs (prompt → LLM → JSON) and run them with a step-by-step trace; safe node types, Redis cache, web UI, 28 tests | Python · FastAPI · OpenAI/Groq/Ollama · MongoDB · Redis |
+| 🔎 [**askmongo**](https://github.com/harshu6397/askmongo) | Turns plain-English questions into MongoDB queries with AI agents, collection detection and query validation | Python · FastAPI · OpenAI · Cohere · MongoDB |
+| 🔀 [**llm-gateway**](https://github.com/harshu6397/llm-gateway) | One unified API for many LLM providers (OpenAI, Anthropic, Groq, Cohere, Ollama…) | TypeScript · Node.js · Zod |
+| 📧 [**email-service**](https://github.com/harshu6397/email-service) | Templated email service with MongoDB-stored Jinja2 templates, history and a dashboard | Python · FastAPI · MongoDB |
+| ☁️ [**bucket-service**](https://github.com/harshu6397/bucket-service) | Async S3 file service with presigned URLs, bulk operations and JWT auth | Python · FastAPI · AWS S3 · Docker |
 | 🔗 [**url-shortener**](https://github.com/harshu6397/url-shortener) | URL shortener REST API | NestJS · TypeScript · Sequelize |
-| 👤 [**opencv-face-recognition**](https://github.com/harshu6397/opencv-face-recognition) | Real-time face recognition streamed over WebSockets | Python · OpenCV · WebSockets |
+| 👤 [**realtime-face-recognition**](https://github.com/harshu6397/realtime-face-recognition) | Real-time face recognition streamed over WebSockets | Python · OpenCV · WebSockets |
 
 > Most of my production work (AI voice agents, CRM backends, real-time systems) lives in private company repositories.
 
